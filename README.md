@@ -14,6 +14,8 @@
 
 ## 快速开始
 
+运行环境：Node.js 22 或更高版本。
+
 ```bash
 # 项目内安装（推荐）
 npm install ispriter --save-dev

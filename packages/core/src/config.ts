@@ -16,7 +16,7 @@ export const SpriterConfigSchema = z.object({
     maxSingleSize: z.number().positive().optional(),
     margin: z.number().nonnegative().default(2),
     prefix: z.string().default('sprite_'),
-    compress: z.union([z.boolean(), z.record(z.unknown())]).default(false),
+    compress: z.union([z.boolean(), z.record(z.string(), z.unknown())]).default(false),
     combine: z.boolean().default(false),
     combineCSSRule: z.boolean().default(true),
     unit: z.enum(['px', 'rem']).default('px'),
