@@ -4,7 +4,7 @@ Thanks for your interest! Here's how to get started.
 
 ## Prerequisites
 
-- Node.js >= 20
+- Node.js 22.18+ (22.x), 24.11+ (24.x) or 26+ to build; the CLI and plugins require Node.js 22+ (built-in fs.promises.glob)
 - pnpm >= 9
 
 ## Setup

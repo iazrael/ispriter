@@ -7,8 +7,8 @@
     "ispriter": "./bin/ispriter.mjs"
   },
   "dependencies": {
-    "@ispriter/cli": "^2.0.0",
-    "@ispriter/core": "^2.0.0"
+    "@ispriter/cli": "workspace:^",
+    "@ispriter/core": "workspace:^"
   },
   "files": [
     "bin",
@@ -16,7 +16,7 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "keywords": [
     "sprite",

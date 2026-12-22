@@ -5,8 +5,8 @@
       "type": "object",
       "properties": {
         "workspace": {
-          "type": "string",
-          "default": "./"
+          "default": "./",
+          "type": "string"
         },
         "input": {
           "type": "object",
@@ -50,77 +50,83 @@
               "type": "string"
             },
             "imageDist": {
-              "type": "string",
-              "default": "./img/"
+              "default": "./img/",
+              "type": "string"
             },
             "format": {
+              "default": "png",
               "type": "string",
               "enum": [
                 "png",
                 "webp"
-              ],
-              "default": "png"
+              ]
             },
             "quality": {
+              "default": 80,
               "type": "number",
               "minimum": 1,
-              "maximum": 100,
-              "default": 80
+              "maximum": 100
             },
             "retina": {
-              "type": "number",
-              "enum": [
-                2,
-                3
+              "anyOf": [
+                {
+                  "type": "number",
+                  "const": 2
+                },
+                {
+                  "type": "number",
+                  "const": 3
+                }
               ]
             },
             "maxSingleSize": {
               "type": "number",
-              "exclusiveMinimum": true,
-              "minimum": 0
+              "exclusiveMinimum": 0
             },
             "margin": {
+              "default": 2,
               "type": "number",
-              "minimum": 0,
-              "default": 2
+              "minimum": 0
             },
             "prefix": {
-              "type": "string",
-              "default": "sprite_"
+              "default": "sprite_",
+              "type": "string"
             },
             "compress": {
+              "default": false,
               "anyOf": [
                 {
                   "type": "boolean"
                 },
                 {
                   "type": "object",
+                  "propertyNames": {
+                    "type": "string"
+                  },
                   "additionalProperties": {}
                 }
-              ],
-              "default": false
+              ]
             },
             "combine": {
-              "type": "boolean",
-              "default": false
+              "default": false,
+              "type": "boolean"
             },
             "combineCSSRule": {
-              "type": "boolean",
-              "default": true
+              "default": true,
+              "type": "boolean"
             },
             "unit": {
+              "default": "px",
               "type": "string",
               "enum": [
                 "px",
                 "rem"
-              ],
-              "default": "px"
+              ]
             },
             "remBase": {
+              "default": 16,
               "type": "number",
-              "exclusiveMinimum": true,
-              "minimum": 0,
-              "default": 16
+              "exclusiveMinimum": 0
             }
           },
           "required": [

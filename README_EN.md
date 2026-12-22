@@ -26,6 +26,8 @@
 
 ## Quick Start
 
+Requires Node.js 22 or later.
+
 ```bash
 npm install ispriter -g
 ispriter -c config.json

@@ -15,7 +15,7 @@
     "dev": "tsup --watch"
   },
   "devDependencies": {
-    "tsup": "^8.4.0"
+    "tsup": "^9.0.0"
   },
   "files": [
     "dist",
